@@ -1,0 +1,230 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+header{
+    max-width: 1600px;
+    background-color: #f5f3f0;
+}
+.container{
+    display: flex;
+    justify-content: space-between;
+    width: 75%;
+    margin: 0 auto;
+    padding-top: 50px;
+    align-items: center;
+}
+.menu_bar{
+    display: flex;
+    gap: 60px;
+
+}
+.menu_bar li{
+    list-style: none;
+}
+.menu_bar li a{
+    text-decoration: none;
+    font-size: 1.2rem;
+    color: black;
+
+}
+.container h2{
+    font-size: 2.6rem;
+}
+
+/* banner section start */
+
+.banner_container{
+    width: 75%;
+    margin: 0 auto;
+
+}
+.banner_container img{
+    width: 100%;
+    margin-bottom: 35px;
+}
+.banner_content{
+    text-align: center;
+    padding: 110px 250px 0px 250px;
+}
+.banner_content p{
+    padding-top: 30px;
+    padding-bottom: 30px;
+    font-size: 1rem;
+    font-weight: 400;
+    color: rgb(110, 110, 110);
+}
+.banner_content h1{
+    font-size: 3rem;
+    font-weight: 700;
+}
+.btn{
+    margin-bottom: 30px;
+    border-radius: 8px;
+    background-color: #FF900E;
+    font-size: 1.2rem;
+    padding: 12px;
+    border: none;
+    color: white;
+    font-weight: 400;
+}
+
+
+/* feature section start here */
+
+#feature{
+    display: flex;
+    width: 70%;
+    margin: 0 auto;
+    padding-top: 85px;
+}
+.team{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 5px;
+    
+}
+.team img{
+    width: 100%;
+}
+
+.team_content{
+    padding: 100px 0px 100px 70px ;
+}
+
+.team_content .btn {
+    margin-top: 32px;
+}
+.team_content p {
+    margin-top: 32px;
+}
+
+.color_ash{
+    color: rgb(79, 79, 79);
+    font-size: 2.6rem;
+    font-weight: 500;
+}
+.color_black{
+    color:black;
+    font-size: 2.6rem;
+    font-weight: 600;
+    
+}
+.color_orange{
+    color:#FF900E;
+    font-size: 2.6rem;
+    font-weight: 700;
+}
+
+
+/* Mobile responsive start here */
+
+@media screen and (max-width:576px){
+    .container {
+    flex-direction: column;
+    
+}
+.menu_bar {
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.banner_content {
+    text-align: center;
+    padding: 50px 0px 0px 0px;
+}
+.banner_content h1 {
+    font-size: 2rem;
+    font-weight: 700;
+    width: 100%;
+
+}
+.container h2 {
+    font-size: 1.6rem;
+    background-color: bisque;
+}
+.banner_container img {
+    margin-bottom: 20px;
+}
+
+
+#feature {
+    flex-direction: column;
+    padding-top: 85px;
+
+
+}
+
+.team {
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    gap: 5px;
+
+
+}
+.team_content {
+    padding: 100px 0px 100px 0px;
+
+
+
+}
+}
+
+
+
+/* tablet start here */
+
+@media screen and (min-width:576px) and (max-width:992px){
+    .menu_bar {
+    
+    gap: 20px;
+    
+}
+
+.banner_content {
+    text-align: center;
+    padding: 50px 0px 0px 0px;
+}
+.banner_content h1 {
+    font-size: 2rem;
+    font-weight: 700;
+    width: 100%;
+
+}
+.container h2 {
+    font-size: 1.6rem;
+    background-color: bisque;
+}
+.banner_container img {
+    margin-bottom: 20px;
+}
+#feature {
+    flex-direction: column;
+    padding-top: 85px;
+    align-items: center;
+
+
+}
+
+.team {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 5px;
+
+
+}
+.team_content {
+    padding: 100px 0px 100px 0px;
+
+
+
+}
+    
+}
+
+
+
+
+
